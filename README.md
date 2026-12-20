@@ -29,6 +29,8 @@ These translations started as machine output and have since been read through an
 
 The [German pack](https://github.com/Ironship/WordHunterWoW-Dictionary-DE) is the one that has been checked by hand, word by word.
 
+The pack also bundles a quest library (see QuestData/README.md): native Classic Era French quest text from pfQuest, plus MultiLanguage reference libraries for Retail, Classic, TBC and MoP Classic that you can select in the quest browser. They never replace the text your client actually shows.
+
 ## Planned
 
 - Add Fish S2 Pro voice recordings for every dictionary entry, so clicking a word plays its pronunciation. Follow the integration used by the German dictionary.

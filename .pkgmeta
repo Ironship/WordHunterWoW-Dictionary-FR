@@ -14,6 +14,7 @@ ignore:
   - curseforge
   - process_batch.ps1
   - Tools
+  - QuestData/Tools
   - Data/cache
   - Data/CuratedFR.jsonl
   - Data/quest_ids.csv
