@@ -38,3 +38,21 @@ if (flavor == "classic" or flavor == "sod" or flavor == "forever") and type(vers
 sources["multilanguage-mop-classic"] = { label = "MultiLanguage MoP Classic", sourceFlavor = "mop-classic", sourceVersionUnverified = true, bilingualPairVerified = false, voiceUnavailable = true, loaded = false, viewLabel = "ML MoP", locales = { frFR = {} }, localeSources = { frFR = { revision = "ec68bc41a009a7ce86f6904d5ea55bedcddff12d", repository = "https://github.com/rubenzantingh/MultiLanguage-fr", path = "Database/Quests/quests.lua", sha256 = "e4ed80b479911a23252792895d19114afecb71c860ca3e0b55f53e2ab3095df7" } } }
 end
 end
+do
+local addon = WordHunterWoW_Addon
+local compat = addon and addon.Compat
+local flavor = compat and compat.GameFlavor and compat.GameFlavor()
+local version = GetBuildInfo and GetBuildInfo()
+if (flavor == "classic" or flavor == "sod" or flavor == "forever") and type(version) == "string" and version:match("^3%.%d+%.%d+$") then
+sources["multilanguage-wrath"] = { label = "MultiLanguage Wrath", sourceFlavor = "wrath", sourceVersionUnverified = true, bilingualPairVerified = false, voiceUnavailable = true, loaded = false, viewLabel = "ML Wrath", locales = { frFR = {} }, localeSources = { frFR = { revision = "4a57ee0ccbbc10f6f502ca0c3bac1fda32888545", repository = "https://github.com/rubenzantingh/MultiLanguage-fr", path = "Database/quests.lua", sha256 = "575d699985d26458711d536862ee891ad2c3f742e085a5ae6075d92a9bc83fb3" } } }
+end
+end
+do
+local addon = WordHunterWoW_Addon
+local compat = addon and addon.Compat
+local flavor = compat and compat.GameFlavor and compat.GameFlavor()
+local version = GetBuildInfo and GetBuildInfo()
+if (flavor == "classic" or flavor == "sod" or flavor == "forever") and type(version) == "string" and version:match("^4%.%d+%.%d+$") then
+sources["multilanguage-cata"] = { label = "MultiLanguage Cataclysm", sourceFlavor = "cata", sourceVersionUnverified = true, bilingualPairVerified = false, voiceUnavailable = true, loaded = false, viewLabel = "ML Cata", locales = { frFR = {} }, localeSources = { frFR = { revision = "c6b0f4db5ad1a42d7846a3a29b9d3f6ba986d22a", repository = "https://github.com/rubenzantingh/MultiLanguage-fr", path = "Database/Quests/quests.lua", sha256 = "377d2d974e0fbb79356f74ce591948f03f7061b2dc791c648b3357d95de7a563" } } }
+end
+end

@@ -11,6 +11,8 @@ Snapshots used here (2026-12-20):
   * multilanguage-tbc: https://github.com/rubenzantingh/MultiLanguage@fe999319f2c9c4c3cdd1bc60c8ae711c079b175f, `Database/Quests/frFR.lua` — 6632 records.
   * multilanguage-retail: https://github.com/rubenzantingh/MultiLanguage-fr@61e277b58e275faa10b14d836d7bfd4f41dbd466, `Database/Quests/quests.lua` — 45090 records.
   * multilanguage-mop-classic: https://github.com/rubenzantingh/MultiLanguage-fr@ec68bc41a009a7ce86f6904d5ea55bedcddff12d, `Database/Quests/quests.lua` — 15961 records.
+  * multilanguage-wrath: https://github.com/rubenzantingh/MultiLanguage-fr@4a57ee0ccbbc10f6f502ca0c3bac1fda32888545, `Database/quests.lua` — 9046 records.
+  * multilanguage-cata: https://github.com/rubenzantingh/MultiLanguage-fr@c6b0f4db5ad1a42d7846a3a29b9d3f6ba986d22a, `Database/Quests/quests.lua` — 13822 records.
 
 Only field-level cleanup was applied (developer/test fields, fields identical
 to the English counterpart and unresolved source controls excluded per field;

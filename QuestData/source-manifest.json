@@ -1341,6 +1341,623 @@
     "References/mop/frFR_062.lua",
     "References/mop/frFR_063.lua"
    ]
+  },
+  "multilanguage-wrath": {
+   "repository": "https://github.com/rubenzantingh/MultiLanguage-fr",
+   "revision": "4a57ee0ccbbc10f6f502ca0c3bac1fda32888545",
+   "path": "Database/quests.lua",
+   "sha256": "575d699985d26458711d536862ee891ad2c3f742e085a5ae6075d92a9bc83fb3",
+   "records": 9046,
+   "excludedCount": 510,
+   "excludedSample": [
+    {
+     "id": 16,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 308,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 349,
+     "field": "description",
+     "reason": "developer/test marker"
+    },
+    {
+     "id": 349,
+     "field": "objectives",
+     "reason": "developer/test marker"
+    },
+    {
+     "id": 410,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 579,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 593,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 619,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 665,
+     "field": "progress",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 779,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 795,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 889,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 996,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 998,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1048,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1132,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1133,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1192,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1193,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1470,
+     "field": "description",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1470,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1485,
+     "field": "description",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1485,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1514,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1598,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1599,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1714,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1878,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1950,
+     "field": "progress",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1978,
+     "field": "description",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1978,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 2523,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2741,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2747,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2748,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2749,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2750,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2878,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2881,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2953,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3363,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3638,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 3640,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 3642,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 3644,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3645,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3646,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3647,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3792,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3803,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    }
+   ],
+   "files": [
+    "References/wrath/frFR_000.lua",
+    "References/wrath/frFR_001.lua",
+    "References/wrath/frFR_002.lua",
+    "References/wrath/frFR_003.lua",
+    "References/wrath/frFR_004.lua",
+    "References/wrath/frFR_005.lua",
+    "References/wrath/frFR_006.lua",
+    "References/wrath/frFR_007.lua",
+    "References/wrath/frFR_008.lua",
+    "References/wrath/frFR_009.lua",
+    "References/wrath/frFR_010.lua",
+    "References/wrath/frFR_011.lua",
+    "References/wrath/frFR_012.lua",
+    "References/wrath/frFR_013.lua",
+    "References/wrath/frFR_014.lua",
+    "References/wrath/frFR_015.lua",
+    "References/wrath/frFR_016.lua",
+    "References/wrath/frFR_017.lua",
+    "References/wrath/frFR_018.lua",
+    "References/wrath/frFR_019.lua",
+    "References/wrath/frFR_020.lua",
+    "References/wrath/frFR_021.lua",
+    "References/wrath/frFR_022.lua",
+    "References/wrath/frFR_023.lua",
+    "References/wrath/frFR_024.lua",
+    "References/wrath/frFR_025.lua",
+    "References/wrath/frFR_026.lua",
+    "References/wrath/frFR_027.lua",
+    "References/wrath/frFR_028.lua",
+    "References/wrath/frFR_029.lua",
+    "References/wrath/frFR_030.lua",
+    "References/wrath/frFR_031.lua",
+    "References/wrath/frFR_032.lua",
+    "References/wrath/frFR_033.lua",
+    "References/wrath/frFR_034.lua",
+    "References/wrath/frFR_035.lua",
+    "References/wrath/frFR_036.lua"
+   ]
+  },
+  "multilanguage-cata": {
+   "repository": "https://github.com/rubenzantingh/MultiLanguage-fr",
+   "revision": "c6b0f4db5ad1a42d7846a3a29b9d3f6ba986d22a",
+   "path": "Database/Quests/quests.lua",
+   "sha256": "377d2d974e0fbb79356f74ce591948f03f7061b2dc791c648b3357d95de7a563",
+   "records": 13822,
+   "excludedCount": 565,
+   "excludedSample": [
+    {
+     "id": 16,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 308,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 349,
+     "field": "description",
+     "reason": "developer/test marker"
+    },
+    {
+     "id": 349,
+     "field": "objectives",
+     "reason": "developer/test marker"
+    },
+    {
+     "id": 410,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 579,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 593,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 619,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 665,
+     "field": "progress",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 779,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 795,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 889,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 996,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 998,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1192,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1193,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1470,
+     "field": "description",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1470,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1514,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1598,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1599,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1714,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1878,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 1950,
+     "field": "progress",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1978,
+     "field": "description",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 1978,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 2523,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2741,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2747,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2748,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2749,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2750,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2878,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2881,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 2953,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3363,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3638,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 3640,
+     "field": "objectives",
+     "reason": "field identical to English; not certified frFR"
+    },
+    {
+     "id": 3644,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3645,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3646,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3647,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3792,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3803,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 3804,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 4041,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 4083,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 4103,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 4104,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 4105,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    }
+   ],
+   "files": [
+    "References/cata/frFR_000.lua",
+    "References/cata/frFR_001.lua",
+    "References/cata/frFR_002.lua",
+    "References/cata/frFR_003.lua",
+    "References/cata/frFR_004.lua",
+    "References/cata/frFR_005.lua",
+    "References/cata/frFR_006.lua",
+    "References/cata/frFR_007.lua",
+    "References/cata/frFR_008.lua",
+    "References/cata/frFR_009.lua",
+    "References/cata/frFR_010.lua",
+    "References/cata/frFR_011.lua",
+    "References/cata/frFR_012.lua",
+    "References/cata/frFR_013.lua",
+    "References/cata/frFR_014.lua",
+    "References/cata/frFR_015.lua",
+    "References/cata/frFR_016.lua",
+    "References/cata/frFR_017.lua",
+    "References/cata/frFR_018.lua",
+    "References/cata/frFR_019.lua",
+    "References/cata/frFR_020.lua",
+    "References/cata/frFR_021.lua",
+    "References/cata/frFR_022.lua",
+    "References/cata/frFR_023.lua",
+    "References/cata/frFR_024.lua",
+    "References/cata/frFR_025.lua",
+    "References/cata/frFR_026.lua",
+    "References/cata/frFR_027.lua",
+    "References/cata/frFR_028.lua",
+    "References/cata/frFR_029.lua",
+    "References/cata/frFR_030.lua",
+    "References/cata/frFR_031.lua",
+    "References/cata/frFR_032.lua",
+    "References/cata/frFR_033.lua",
+    "References/cata/frFR_034.lua",
+    "References/cata/frFR_035.lua",
+    "References/cata/frFR_036.lua",
+    "References/cata/frFR_037.lua",
+    "References/cata/frFR_038.lua",
+    "References/cata/frFR_039.lua",
+    "References/cata/frFR_040.lua",
+    "References/cata/frFR_041.lua",
+    "References/cata/frFR_042.lua",
+    "References/cata/frFR_043.lua",
+    "References/cata/frFR_044.lua",
+    "References/cata/frFR_045.lua",
+    "References/cata/frFR_046.lua",
+    "References/cata/frFR_047.lua",
+    "References/cata/frFR_048.lua",
+    "References/cata/frFR_049.lua",
+    "References/cata/frFR_050.lua",
+    "References/cata/frFR_051.lua",
+    "References/cata/frFR_052.lua",
+    "References/cata/frFR_053.lua",
+    "References/cata/frFR_054.lua",
+    "References/cata/frFR_055.lua"
+   ]
   }
  },
  "nativeClassic": {
@@ -2559,6 +3176,99 @@
   "References/mop/frFR_061.lua": "6573a495d4a7c0afc80d2c164aae5b1814847e64b57ad129ea8ec851b8b53265",
   "References/mop/frFR_062.lua": "94b0533397d7288cba64696cf063a12a668253bac96c490b5073ecc8fe2fb0e9",
   "References/mop/frFR_063.lua": "ceaab57744af29410962dcd3c0fb116f5274bcf82572efa23da669e5a7068bd7",
-  "ReferenceMetadata.lua": "95e855f87d5d0cee3e238801338a04ea005efd6fdf7dab272c84f36ee19bfd3e"
+  "References/wrath/frFR_000.lua": "b8aa53d99e3d7db546c88cea44d46ca416ce4eed82a55185c4341cc2df0a751a",
+  "References/wrath/frFR_001.lua": "c36af3ea20c223562aab3c16dd5f87aa91a80a0b2bffce497ea5ef6d267dc1e7",
+  "References/wrath/frFR_002.lua": "62caa9e79d8f8ee16975d95bf1fb918200406add8478a881383918c3703159b1",
+  "References/wrath/frFR_003.lua": "85a26395b072425f7b8b1990146a6f92721ba6e9a4cae85bd81732abe1dba23b",
+  "References/wrath/frFR_004.lua": "842af9ecaebda3c28af76f3d2744fb39fddb66b7243460d3e184433d2bfd55a0",
+  "References/wrath/frFR_005.lua": "a04ba74176133acf3437241e540752a0edb43e66cc5418dc725bdcdab4696b6c",
+  "References/wrath/frFR_006.lua": "afc301bbbaf11cfef1785d63d3c8e48db248c4c818a1da11dfdb1b23600270be",
+  "References/wrath/frFR_007.lua": "c614bbc95383f4287de225bb2e0a9eea0035d72b8e39a119b11dadc14dd00054",
+  "References/wrath/frFR_008.lua": "88031c6ac24be9f246509bd0361ae0aaf51dd8a0e127aa7ce7c0ce5be851a7de",
+  "References/wrath/frFR_009.lua": "4efc26a9c7b0736c58f0f3b5ece35929fd23e73641b58f4c4cf2ee381ca986b1",
+  "References/wrath/frFR_010.lua": "f296f849ac393bb31232c3dd0e4a29e59472e048d6e9102230cbdd63459a2455",
+  "References/wrath/frFR_011.lua": "b0305da64482a18cc679a83f662b18bb7db4b1bb1c42f4e1ddf0c01deb3fe60c",
+  "References/wrath/frFR_012.lua": "310c4021deadf183253afc11d503d34e8bb03825d570aad368c45d21f8cb554d",
+  "References/wrath/frFR_013.lua": "842b12b1dc4a22574d4cd12d31fa3fd0962c304c4c094defd27299cc1df5b00e",
+  "References/wrath/frFR_014.lua": "5cddcb2997c90080a5696ca9c75416726b2d3ccebaaa238271d7dd9abd884d82",
+  "References/wrath/frFR_015.lua": "0dc7b2bc446ea2b1481e5c0eaec47235c7f88441d11284819206d2064abaf41a",
+  "References/wrath/frFR_016.lua": "19acfe2322982d1039d567506ea5b92cf6b68ab0501f8776956322af521e6aad",
+  "References/wrath/frFR_017.lua": "a9ca5e6a932183b9c48fbb3cd231ce06c455623cb7b4c7877eb8b88269258507",
+  "References/wrath/frFR_018.lua": "39754882d2c760753f43235130eee9f88927385d97b42577ab4c22c7499c8267",
+  "References/wrath/frFR_019.lua": "556a569e710382ef5504ea9a7a64d63174b9ec86ef1f68c7fe79eb978b639bac",
+  "References/wrath/frFR_020.lua": "2799453e3f434796652d682992d96d6a3b3b232565f1a00ce4a0a70ddd871f10",
+  "References/wrath/frFR_021.lua": "01d6a3758a0eeae21035d6a3546ea4bfa00765bc3fc2067a0e8deaa371eb4412",
+  "References/wrath/frFR_022.lua": "c4be3ddc3d36eecb122b785d1ff72bb58ee1299d20ca208b47881c7c8a37ecfd",
+  "References/wrath/frFR_023.lua": "bb5a6d9a250ff459de89367c31858539fbaaef459aacce44877969879329c638",
+  "References/wrath/frFR_024.lua": "ace05da48b05e08e341b7c89a3e6ef24c5e727fd76334be186e3afdfe9192e2a",
+  "References/wrath/frFR_025.lua": "986daad94d77cdd1f69b1f834a6c015bb0b916c0d6e55613f393714d9590d1fb",
+  "References/wrath/frFR_026.lua": "a0fa3b7ff76147edbd5a6d1db763f80c9995e59d9dc1f84062fdf7e44a1212b1",
+  "References/wrath/frFR_027.lua": "111a67dd89637a1261ad53805a44ebcea69d3dc87a4614ea7803e53c0e4defba",
+  "References/wrath/frFR_028.lua": "f674e45e72c96314b69bc55ae6ca6bce238f173c59388a5003eb614f0e8f77fc",
+  "References/wrath/frFR_029.lua": "5afe935d06cbcc25b3b670843dd6f8b1897dda3c1ff1ff5a69844a570359c57f",
+  "References/wrath/frFR_030.lua": "2e34887e402ea7bf9471aba9e2ff2730ee4b4f3c4b656b6b5dfdf610c48b0fa9",
+  "References/wrath/frFR_031.lua": "6e7b7d1943e80c1dc89b26a631cf4dcc9213c18e45cf73013c4a7499a67b19a9",
+  "References/wrath/frFR_032.lua": "902e04b86673a3ced63f71a8bae6529e48c657ebaa6f552d042963cc2e06383c",
+  "References/wrath/frFR_033.lua": "46957f1037c2bd6cd2a19756da9fdbe958335f6f5130b9df0bd2bf9b19b4add9",
+  "References/wrath/frFR_034.lua": "a30c8570be0141a1f206bc51b93b5c9d889059760f36f66bcddbf86270254c07",
+  "References/wrath/frFR_035.lua": "80a09200cfaaf1be510cc68d97b51ab2da9c2a6cbd03a66dd3e570a980e47986",
+  "References/wrath/frFR_036.lua": "5af19d28b6f9a74b2fa4a736dfef9fb38e0aa13fc89a2da5615e227b043ac6e8",
+  "References/cata/frFR_000.lua": "130cb76fc73c71812b6ac3469bc50b861612e6c3603feb59cf8c91e3280fd978",
+  "References/cata/frFR_001.lua": "1bb7bb98860a712358c31594d3cee3fc44b0dd5bb6fd6471fd2e2f9342f1cb95",
+  "References/cata/frFR_002.lua": "e28f8cc12ec141ab2d103f55b8fbe079988a68fe7f5a0651e194da7757b9eee9",
+  "References/cata/frFR_003.lua": "21cb0ef4a35d897067e3411aa83524140b0bdbddbe7d024d9457e6a94c2338a3",
+  "References/cata/frFR_004.lua": "b30b2cb4f4fd16007a5a154566bb3d0263a9de7f46f49daf665bf76ae667cd60",
+  "References/cata/frFR_005.lua": "3d5c7da380cc86af856034acf6db13eaf667dcdc0968d5dcc4df375b2322d05a",
+  "References/cata/frFR_006.lua": "af82ab42860bfe4bf28c64f1e282721ab1fb436f6f4e15676a3a24f330a5f8fa",
+  "References/cata/frFR_007.lua": "ea529f97bca267621ee354c38f2c30ca07cfdb60e5ced7733af36a828f995575",
+  "References/cata/frFR_008.lua": "7e327668c42d8c51318509e27d99b7889d171d58077141f67778e29dce25dde2",
+  "References/cata/frFR_009.lua": "bfc6637f758cbe0d675a12cde59fce91bc37bccc6f93a69fc3e1113505c865b6",
+  "References/cata/frFR_010.lua": "38b5702b81b902276ba94faedef06f3eea8c6f18582ead19087e02c28e737f81",
+  "References/cata/frFR_011.lua": "5b5782d5f6f26d34bd6d00d1d1900b99cf3ce58c69d1d2af3657e2988a1d10d9",
+  "References/cata/frFR_012.lua": "5a542ebae288e786b9a015972d92e0a73744dad6d07d05b25beac166a3aaf3fb",
+  "References/cata/frFR_013.lua": "e839c9b3661444fd998f9e43ec01f400888953add7e6bb6da0a23c855e238dc2",
+  "References/cata/frFR_014.lua": "dc6fb33bd89b24b21efbd71948b08366ee0262255a2d26d83ee0e8f5f3f72b78",
+  "References/cata/frFR_015.lua": "0e2116a8f7311e57afef2ce1f284536ece26e0ce6c26f084ef545a173f31370c",
+  "References/cata/frFR_016.lua": "eabc28385dbefc907e830921f8cba9adcdcf7918d304ae75fb22a308d6a4cd02",
+  "References/cata/frFR_017.lua": "1130740be13c2ad90f852c64b29c285780d6ac85f410bc561e9a31aba8aca0f4",
+  "References/cata/frFR_018.lua": "f2e91c465ee710b86c2079d978e776c0ae620afdce697d59a3480600e53e506f",
+  "References/cata/frFR_019.lua": "a01e9af943a7dfd5206439855916a2a09140a53e11434bcae94a797167680ea9",
+  "References/cata/frFR_020.lua": "238c1417eeaf0125373ee0ac08782c40f389add473e251a2094d0dd1bd67a547",
+  "References/cata/frFR_021.lua": "ad5e73fa486b8d5caf22d22eafee9abb8408ac132196a6b3ada5ed2d3bfc2b9b",
+  "References/cata/frFR_022.lua": "cd7c64d3cd9f11ffef6644d2bf5e3965fbe11cb81d06b187acbe25d3b85aac45",
+  "References/cata/frFR_023.lua": "48a1a24b8e27685350319d01e0b6c090e616f514242a36bf90713d9eefe185e7",
+  "References/cata/frFR_024.lua": "5b35eb7835870205f9572bf393f38d3d7c421c56f97fd40e20bde3f092a44568",
+  "References/cata/frFR_025.lua": "00a8a8cf749579ea5322b6b8c9914478b82a3e7988080efed8055427f9151cd4",
+  "References/cata/frFR_026.lua": "e39ca4f8f95c0cee9a7efc0058e3ae68d565a78eb1e665525045f8a28ce88629",
+  "References/cata/frFR_027.lua": "b9404863367abb6eb8a4f43fab9350c2dd27da613749c938695ab867177684cb",
+  "References/cata/frFR_028.lua": "0217e64a60dac1ffce3a1e035233766a4eb4045ef44e7807e776c7cd39a43446",
+  "References/cata/frFR_029.lua": "b4ac304296f13246ef64728027dcda8de824a1d2ead8bb481854152631cd544b",
+  "References/cata/frFR_030.lua": "10fb8e4b0175ae30aa89a1c8740e28b8a0138542d10e75d9811fd1dd8992bcb6",
+  "References/cata/frFR_031.lua": "9b7852204262efe99d3897d1738fc6cbf99b0043abcb0d375d12370c45e12f3e",
+  "References/cata/frFR_032.lua": "87cd22920c6db25c25158b25e81a1b7e55513211c1605988e871ac8c2d10c03b",
+  "References/cata/frFR_033.lua": "03f96004253c34a6e9a03941c43afd42a3de16056580b1bd761382096cbe069c",
+  "References/cata/frFR_034.lua": "752d452abc7149887fcdfcc30b2934d9189b8167e586d636cc612d1f9cfb7ffc",
+  "References/cata/frFR_035.lua": "1862c8817cc07b59caa882f71a8ef8b3bdcfecc4bfaeef950397d1562d8a0799",
+  "References/cata/frFR_036.lua": "caf54b285b64096b5c61659e082b3a64e0abe0bd5869f9cc0a86e31196e6e22e",
+  "References/cata/frFR_037.lua": "bb74991fcc969905c23c0edcf2af75084859382e2adfe43f03aecfdb2d52545b",
+  "References/cata/frFR_038.lua": "37d0c19cb9ea3d84e1d1bdeec751d8c0793a8f8b317da7c34dee004533f82539",
+  "References/cata/frFR_039.lua": "a933e56a9bd2ffc9af1be72ef91acb1de265e27a3ab6425a6f5bd7ea7d389678",
+  "References/cata/frFR_040.lua": "a2d97e7cb91b3165bc39f95d4537a65bf87ce686ec6dc42aecbd313026342f2b",
+  "References/cata/frFR_041.lua": "97601ef7b97216a93ea275768140a24fa1c075c942f0b1ca06b357e1457c627e",
+  "References/cata/frFR_042.lua": "9cc153ad9e04939a6b154738cd4e34b94db11cdb176940255c58d5e0206e16fd",
+  "References/cata/frFR_043.lua": "a2a388b47bdb519e2d1b43d0080ac084590f45dd1e86116c2ca4fabfc6c70162",
+  "References/cata/frFR_044.lua": "76a445b100a77447542a285f90015ffea2f0d09ae2533af80674c2da97fc4534",
+  "References/cata/frFR_045.lua": "05b73a9c169cafe9e0a2381de8101be33bedc2a74be2fa2d7d9e596ce8044721",
+  "References/cata/frFR_046.lua": "3b7c1c122287bf7791e1f1dd65c533d23df99cd8b8478403f7bc1871ff450d97",
+  "References/cata/frFR_047.lua": "1b6e37c003bf9abe8f3867220ffb61ff78804ddc73d2ef79bfcaa08048fb6e98",
+  "References/cata/frFR_048.lua": "97464474cd319da9910559e01c24966f6f4edaf946314c74d126349314b0fbcc",
+  "References/cata/frFR_049.lua": "cd3c54489e52402da2c8344fd7ee776cd548bb667d183e4ac85d0af84b7212ff",
+  "References/cata/frFR_050.lua": "b157c98c142ae047ab140633bf0d1ea6cfa87e3dd539884ee1b7a4fa3362fc34",
+  "References/cata/frFR_051.lua": "a7e9f8e0c0c93e1d35b978008eae4b36b56d535d75c594ca90e610a61cd54630",
+  "References/cata/frFR_052.lua": "d950238c01c17f7430730168a4f45f4fb44d99aafff770ba4d9388043961ed5e",
+  "References/cata/frFR_053.lua": "5c21e306fb5be0b0d40bcef99387caed290f3363acf550e7fe905191eed56440",
+  "References/cata/frFR_054.lua": "acbbdc8e32cfcd6c2278bd95dc950678207084f5dab1ff7380755b65c7a9d3b8",
+  "References/cata/frFR_055.lua": "e99e2b7fa9ec6d416347ecf5495101545ac07ad9083eb08aa84ae6abe9fd144f",
+  "ReferenceMetadata.lua": "7448d1a9137cb377fe45d6a8c241c6bdc26a822aad6079f380472adff05735f4"
  }
 }

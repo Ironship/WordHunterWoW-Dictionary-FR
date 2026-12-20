@@ -3,7 +3,7 @@
 ## Notes: Optional French-English quest dictionary. Requires WordHunterWoW 1.22.6 or newer, which loads it when this language is chosen.
 ## IconTexture: Interface\AddOns\WordHunterWoW-Dictionary-FR\icon
 ## Author: Ironship
-## Version: 1.3.1
+## Version: 1.3.2
 ## Dependencies: WordHunterWoW
 ## LoadOnDemand: 1
 
@@ -322,3 +322,96 @@ QuestData/References/mop/frFR_060.lua
 QuestData/References/mop/frFR_061.lua
 QuestData/References/mop/frFR_062.lua
 QuestData/References/mop/frFR_063.lua
+QuestData/References/wrath/frFR_000.lua
+QuestData/References/wrath/frFR_001.lua
+QuestData/References/wrath/frFR_002.lua
+QuestData/References/wrath/frFR_003.lua
+QuestData/References/wrath/frFR_004.lua
+QuestData/References/wrath/frFR_005.lua
+QuestData/References/wrath/frFR_006.lua
+QuestData/References/wrath/frFR_007.lua
+QuestData/References/wrath/frFR_008.lua
+QuestData/References/wrath/frFR_009.lua
+QuestData/References/wrath/frFR_010.lua
+QuestData/References/wrath/frFR_011.lua
+QuestData/References/wrath/frFR_012.lua
+QuestData/References/wrath/frFR_013.lua
+QuestData/References/wrath/frFR_014.lua
+QuestData/References/wrath/frFR_015.lua
+QuestData/References/wrath/frFR_016.lua
+QuestData/References/wrath/frFR_017.lua
+QuestData/References/wrath/frFR_018.lua
+QuestData/References/wrath/frFR_019.lua
+QuestData/References/wrath/frFR_020.lua
+QuestData/References/wrath/frFR_021.lua
+QuestData/References/wrath/frFR_022.lua
+QuestData/References/wrath/frFR_023.lua
+QuestData/References/wrath/frFR_024.lua
+QuestData/References/wrath/frFR_025.lua
+QuestData/References/wrath/frFR_026.lua
+QuestData/References/wrath/frFR_027.lua
+QuestData/References/wrath/frFR_028.lua
+QuestData/References/wrath/frFR_029.lua
+QuestData/References/wrath/frFR_030.lua
+QuestData/References/wrath/frFR_031.lua
+QuestData/References/wrath/frFR_032.lua
+QuestData/References/wrath/frFR_033.lua
+QuestData/References/wrath/frFR_034.lua
+QuestData/References/wrath/frFR_035.lua
+QuestData/References/wrath/frFR_036.lua
+QuestData/References/cata/frFR_000.lua
+QuestData/References/cata/frFR_001.lua
+QuestData/References/cata/frFR_002.lua
+QuestData/References/cata/frFR_003.lua
+QuestData/References/cata/frFR_004.lua
+QuestData/References/cata/frFR_005.lua
+QuestData/References/cata/frFR_006.lua
+QuestData/References/cata/frFR_007.lua
+QuestData/References/cata/frFR_008.lua
+QuestData/References/cata/frFR_009.lua
+QuestData/References/cata/frFR_010.lua
+QuestData/References/cata/frFR_011.lua
+QuestData/References/cata/frFR_012.lua
+QuestData/References/cata/frFR_013.lua
+QuestData/References/cata/frFR_014.lua
+QuestData/References/cata/frFR_015.lua
+QuestData/References/cata/frFR_016.lua
+QuestData/References/cata/frFR_017.lua
+QuestData/References/cata/frFR_018.lua
+QuestData/References/cata/frFR_019.lua
+QuestData/References/cata/frFR_020.lua
+QuestData/References/cata/frFR_021.lua
+QuestData/References/cata/frFR_022.lua
+QuestData/References/cata/frFR_023.lua
+QuestData/References/cata/frFR_024.lua
+QuestData/References/cata/frFR_025.lua
+QuestData/References/cata/frFR_026.lua
+QuestData/References/cata/frFR_027.lua
+QuestData/References/cata/frFR_028.lua
+QuestData/References/cata/frFR_029.lua
+QuestData/References/cata/frFR_030.lua
+QuestData/References/cata/frFR_031.lua
+QuestData/References/cata/frFR_032.lua
+QuestData/References/cata/frFR_033.lua
+QuestData/References/cata/frFR_034.lua
+QuestData/References/cata/frFR_035.lua
+QuestData/References/cata/frFR_036.lua
+QuestData/References/cata/frFR_037.lua
+QuestData/References/cata/frFR_038.lua
+QuestData/References/cata/frFR_039.lua
+QuestData/References/cata/frFR_040.lua
+QuestData/References/cata/frFR_041.lua
+QuestData/References/cata/frFR_042.lua
+QuestData/References/cata/frFR_043.lua
+QuestData/References/cata/frFR_044.lua
+QuestData/References/cata/frFR_045.lua
+QuestData/References/cata/frFR_046.lua
+QuestData/References/cata/frFR_047.lua
+QuestData/References/cata/frFR_048.lua
+QuestData/References/cata/frFR_049.lua
+QuestData/References/cata/frFR_050.lua
+QuestData/References/cata/frFR_051.lua
+QuestData/References/cata/frFR_052.lua
+QuestData/References/cata/frFR_053.lua
+QuestData/References/cata/frFR_054.lua
+QuestData/References/cata/frFR_055.lua
