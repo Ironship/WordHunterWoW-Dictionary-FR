@@ -3,7 +3,7 @@
 ## Notes: Optional French-English quest dictionary. Requires WordHunterWoW 1.22.6 or newer, which loads it when this language is chosen.
 ## IconTexture: Interface\AddOns\WordHunterWoW-Dictionary-FR\icon
 ## Author: Ironship
-## Version: 1.3.3
+## Version: 1.3.4
 ## Dependencies: WordHunterWoW
 ## LoadOnDemand: 1
 
