@@ -46,6 +46,35 @@ Further modification by Ironship, 14 November 2026:
     same way for single words: 2,059 were added. Names of items, spells and NPCs
     were not taken.
 
+Additional modification by Ironship, 20 December 2026:
+
+  * The quest and entity corpus was rebuilt from current MultiLanguage
+    snapshots (Retail: rubenzantingh/MultiLanguage-fr@61e277b58e275faa10b14d836d7bfd4f41dbd466;
+    Classic Era: rubenzantingh/MultiLanguage@949eae38ce2764df383a40f272308fb5e2e6ffa8;
+    Burning Crusade Classic: rubenzantingh/MultiLanguage@fe999319f2c9c4c3cdd1bc60c8ae711c079b175f;
+    Mists of Pandaria Classic: rubenzantingh/MultiLanguage-fr@ec68bc41a009a7ce86f6904d5ea55bedcddff12d),
+    under the same author permission reported above. Item/spell/NPC
+    descriptions (additional_info/subname) were read this time as well as
+    quest title/description/objectives/progress/completion; fields identical
+    to their English counterpart were skipped. 20,927 single words the
+    dictionary did not hold were added; 2,136 corpus tokens were deliberately
+    not taken (2,054 run-together/markup artifacts of the scraped data and
+    English-residue tokens with no French dictionary evidence, and 82 further
+    tokens rejected in the manual audit pass). As above, no quest sentence
+    is shipped by the dictionary itself.
+  * Glosses for the additions came from, in order: official English names
+    aligned from the parallel English entity/quest data, Wiktionary
+    translations (via Kaikki/Wiktextract extractions of the French and
+    English editions; Wiktionary data is CC BY-SA 4.0 / GFDL, see
+    https://kaikki.org), the MUSE bilingual dictionaries (Facebook AI;
+    CC BY-NC 4.0 — single-word translation pairs only), and Helsinki-NLP
+    MarianMT models (Apache-2.0) for the remainder. The 1,500 most frequent
+    additions and 330 suspicious identical-gloss legacy entries were then
+    read through in quest context by audit passes for this project.
+  * 296 legacy curated rows that were never shipped (English-to-English
+    residue absent from the corpus) were removed from CuratedFR.jsonl; they
+    were not part of the shipped dictionary before either.
+
 World of Warcraft content and materials are trademarks and copyrights of
 Blizzard Entertainment or its licensors. This addon is not affiliated with or
 endorsed by Blizzard Entertainment, and the GNU General Public License above

@@ -2,7 +2,7 @@
 
 Learning French from quests is great until every second sentence sends you to a translator.
 
-This is a ready-made French→English glossary built from real quest text, so the words you click already have a meaning waiting. **73,447 words.**
+This is a ready-made French→English glossary built from real quest text, so the words you click already have a meaning waiting. **94,543 words.**
 
 ## Install
 
@@ -24,6 +24,8 @@ These translations started as machine output and have since been read through an
 **1,062 words were added on 2026-11-14** (781 ordinary words and 281 names) from a second pass over the French quest text in MultiLanguage, which found words the dictionary did not have yet. Only single words were taken; no sentence is shipped. These glosses are machine translations and have not been read through by hand, and the names are kept as they are.
 
 **2,059 more words were added on 2026-11-14** from the item, spell and NPC descriptions in MultiLanguage (ordinary words such as terms of equipment and spell effects; the names of items, spells and NPCs were not taken). These glosses are machine translations too and have not been read through by hand.
+
+**20,927 words were added on 2026-12-20** from a rebuilt corpus: the current MultiLanguage French quest and entity text (Retail, Classic Era, Burning Crusade Classic and Mists of Pandaria Classic), tokenised the same way as the rest of the dictionary. Every word the corpus contains now has an entry, except source artifacts (run-together tokens from missing spaces in the scraped data) and English residue that leaked into the French files, which were left out on purpose. The 1,500 most frequent new words were read through and corrected in context; the rarer ones were glossed from dictionary lookups (Wiktionary, MUSE) and machine translation, in that order. In the same pass, 330 existing entries whose gloss was identical to the French word were audited: 49 were corrected and 121 were removed as English residue.
 
 The [German pack](https://github.com/Ironship/WordHunterWoW-Dictionary-DE) is the one that has been checked by hand, word by word.
 
