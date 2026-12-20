@@ -31,6 +31,8 @@ The [German pack](https://github.com/Ironship/WordHunterWoW-Dictionary-DE) is th
 
 The pack also bundles a quest library (see QuestData/README.md): native Classic Era French quest text from pfQuest, plus MultiLanguage reference libraries for Retail, Classic, TBC, Wrath, Cataclysm and MoP Classic that you can select in the quest browser. They never replace the text your client actually shows.
 
+The pack also bundles Classic entity references (see EntityData/source-manifest.json): item, spell and NPC names with their tooltip text and NPC roles in French and English, from the same pinned MultiLanguage Classic snapshot as the German pack. They are static learning references and never replace the names your client shows.
+
 ## Planned
 
 - Add Fish S2 Pro voice recordings for every dictionary entry, so clicking a word plays its pronunciation. Follow the integration used by the German dictionary.
